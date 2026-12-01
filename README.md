@@ -17,6 +17,7 @@ The current user interface is in Chinese.
 | Flag overlay | Show flag letters, distance, and ownership: green for friendly, red for enemy, and gold for neutral |
 
 The launcher detects the game automatically. After starting the helper, you can show or hide the panel with **F2**. Enabled features continue running while the panel is hidden. The panel and battlefield overlays hide when you switch to another application.
+![Uploading image.png…]()
 
 ## Requirements
 
